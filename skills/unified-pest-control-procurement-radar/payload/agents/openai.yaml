@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "病虫害统防统治招投标商机雷达"
+display_name_en: "Unified Pest Control Procurement Radar"
+short_description: "查统防统治作业服务、补贴与主体遴选商机"
+description: "面向统防统治服务组织与专业化防治企业发现病虫害统防统治采购线索；覆盖整建制统防统治、政府购买统防统治服务、统防统治作业补贴与服务主体遴选、统防统治与绿色防控融合、应急统防统治及飞防作业；默认查全国近30个自然日第1页，排除农药化肥实物单采、监测预警系统建设、非统防统治的绿色防控示范区、植保机械购置与农田工程，分析默认近6个月有限样本。"
+default_prompt: "使用 $unified-pest-control-procurement-radar 查询病虫害统防统治商机，并保留作物与防治对象、面积与亩次、业务形态、补贴或单价口径、作业窗口及服务资格条件的核验状态。"
+examples_zh:
+  - "查全国近30天统防统治服务和作业补贴项目，先看第1页。"
+  - "查河南、安徽、湖南政府购买统防统治服务和统防统治服务组织遴选线索。"
+  - "分析近6个月统防统治作业采购，说明作物、亩次、作业方式和单价口径。"
+examples_en:
+  - "Find nationwide unified pest control service and operation subsidy projects from the past 30 days, starting with page one."
+  - "Find government-purchased unified pest control services and service provider selection notices in Henan, Anhui and Hunan."
+  - "Analyze six months of unified pest control procurement, stating crops, mu-times, operation methods and price bases."
+interface:
+  display_name: "病虫害统防统治招投标商机雷达"
+  short_description: "查统防统治作业服务、补贴与主体遴选商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $unified-pest-control-procurement-radar 查询病虫害统防统治商机。"
